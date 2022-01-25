@@ -1,3 +1,3 @@
-# Mobile Thinking
+### Mobile Thinking 
 
 Introduction goes here..
